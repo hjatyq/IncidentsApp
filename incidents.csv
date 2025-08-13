@@ -1,0 +1,6 @@
+id,titre,description,service,date
+1,Incident 1,Problème machine,Production,2023-03-12
+2,Incident 2,Panne électrique,Maintenance,2023-04-10
+3,Incident 3,Problème de sécurité,Sécurité,2024-01-20
+4,Incident 4,Problème machine,Production,2024-02-05
+5,Incident 5,Problème réseau,IT,2023-11-12
